@@ -1,6 +1,6 @@
 # 📊 Análise de Vendas com Python
 
-Este projeto foi desenvolvido com o objetivo de praticar lógica de programação aplicada à análise de dados utilizando Python.
+Esse projeto foi desenvolvido com o objetivo de praticar lógica de programação aplicada à análise de dados utilizando Python.
 
 ## 🔍 Funcionalidades
 
